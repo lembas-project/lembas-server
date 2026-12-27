@@ -28,7 +28,7 @@ jobs:
       run: |
         python -m pip install pre-commit
     - name: Install pixi
-      uses: prefix-dev/setup-pixi@7c6c31c9dd8bb847bf7f595d2136ab6876c16874 # main
+      uses: prefix-dev/setup-pixi@a3e634402bcf54842decf553c098ed8bbc737553 # main
       with:
         pixi-version: v0.85.0
     - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9   # v6.1.0
